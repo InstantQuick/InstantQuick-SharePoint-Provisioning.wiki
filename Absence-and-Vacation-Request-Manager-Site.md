@@ -6,6 +6,7 @@ The package demonstrates provisioning of:
 * Site Columns
 * Content Types
 * Lists
+* List items by including WebCreatorBuilderOptions
 * Workflows
 * Navigation
 * Feature removal
