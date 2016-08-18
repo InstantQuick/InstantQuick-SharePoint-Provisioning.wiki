@@ -5,8 +5,9 @@ Removes items including subsites from a SharePoint site based on the contents of
     
     
 ## SYNTAX
+~~~
 Uninstall-IQSiteDefinition [-ClientContext] <ClientContext> [-Web] <Web> [[-AbsoluteJSONPath] <String>] [-SiteDefinition <SiteDefinition>] [-VerboseNotify] [-Force] [<CommonParameters>]
-    
+~~~    
     
 ## DESCRIPTION
 Removes items including subsites from a SharePoint site based on the contents of the site definition.
