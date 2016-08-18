@@ -1,4 +1,3 @@
-NAME
 #Install-IQAppManifest
 
 ## SYNOPSIS
@@ -6,7 +5,9 @@ Provisions items in a SharePoint site based on the contents of the manifest and 
     
     
 ## SYNTAX
+~~~
 Install-IQAppManifest [-ClientContext] <ClientContext> [-Web] <Web> [-AbsoluteJSONPath <String>] [-AppManifest <AppManifestBase>] [-VerboseNotify]
+~~~
     
 ## DESCRIPTION
 Provisions items in a SharePoint site based on the contents of the manifest and any associated files. 
