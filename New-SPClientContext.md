@@ -9,8 +9,9 @@ Connects to SharePoint 2013, SharePoint 2016, or SharePoint Online and returns a
     
     
 ## SYNTAX
+~~~
 New-SPClientContext [-SiteURL] <String> \[\[-Online]] [-UserName] <String> [-Password] <String>
-    
+~~~    
     
 ## DESCRIPTION
 Connects to SharePoint 2013, SharePoint 2016, or SharePoint Online and returns a new Microsoft.SharePoint.Client.ClientContext instance. The new ClientContext will contain fully loaded Site and Web properties.
