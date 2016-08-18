@@ -21,7 +21,9 @@ There are three sample packages provided. These demonstrate the features of the 
 
 To use these you will need access to a SharePoint 2013, SharePoint Online, or SharePoint 2016 site in which you are the owner. It is recommended that you create a new Team site for each sample you want to deploy.
 
-Download the package(s) of your choice and extract the files. Then open PowerShell and enter the following. *Note: Include the -Online switch if you are using SharePoint Online*
+Download the package(s) of your choice and extract the files. Then open PowerShell and enter the following. 
+
+**Note: Include the -Online switch if you are using SharePoint Online**
 
 ~~~
 $man = New-IQAppManifest -JSONFilePath "[PathToTheSamplePackageFolder]\manifest.json"
@@ -35,4 +37,9 @@ $ctx = New-SPClientContext -SiteURL $target -UserName $user -Password $password 
 Install-IQAppManifest -ClientContext $ctx -Web $ctx.Web -AppManifest $man -VerboseNotify
 ~~~ 
 
+As the Install-IQAppManifest runs, you will see detailed output that tells you what is happening. When it finishes, open your site and have a look!
 
+## Next Steps
+* Create a manifest from the [[Absence and Vacation Request Manager Site]] 
+* Create a manifest from the [[Angular and Bootstrap Parts Site]]
+* Create a manifest from the [[Board of Directors Site]]
