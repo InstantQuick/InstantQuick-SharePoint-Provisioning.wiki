@@ -36,7 +36,7 @@ This repository includes the .NET class libraries we use at InstantQuick and a c
         * [[Get-RoleDefinitionCreator]]
         * [[Get-UserCustomActionCreators]]
         * [[Get-WebCreator]]
-    * [[Utility Commands]]
+    * Utility Commands
         * [[ConvertTo-BlobStorageIQApp]]
         * [[Format-Xml]]
 * [[Using the .NET Class Libraries in Your Own Applications]]
