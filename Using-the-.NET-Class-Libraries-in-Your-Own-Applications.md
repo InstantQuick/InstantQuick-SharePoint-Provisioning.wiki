@@ -1,1 +1,1 @@
-Using the .NET Class Libraries in Your Own Applications
+Nuget package and tutorial coming soon!
