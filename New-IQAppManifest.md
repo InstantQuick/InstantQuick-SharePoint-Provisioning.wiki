@@ -1,15 +1,12 @@
 # New-IQAppManifest
 
-## NAME
-New-IQAppManifest
-    
-# SYNOPSIS
+## SYNOPSIS
 Creates an instance of an AppManifestBase object from scratch or from JSON
-   
     
 ## SYNTAX
+~~~
 New-IQAppManifest [[-JSON] <String>] [[-JSONFilePath] <String>] [[-PreserveBaseFilePath] <Boolean>] [[-StorageAccount] <String>] [[-AccountKey] <String>] [[-Container] <String>] [<CommonParameters>]
-    
+~~~    
     
 ## DESCRIPTION
 New-IQAppManifest returns an object of type IQAppProvisioningBaseClasses.Provisioning.AppManifestBase as a new object or from JSON.
